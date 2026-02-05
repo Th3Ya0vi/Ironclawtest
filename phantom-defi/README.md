@@ -22,10 +22,10 @@ cp .env.example .env.local
 Add your App ID to `.env.local`:
 
 ```env
-# Phantom Portal App ID
-NEXT_PUBLIC_PHANTOM_APP_ID=48c54fbf-0805-4176-9e71-2c741e791793
+# Phantom Portal App ID (from phantom.com/portal)
+NEXT_PUBLIC_PHANTOM_APP_ID=your-app-id-from-portal
 
-# Optional (template also derives this from window.location.origin)
+# Optional (the template also derives this from window.location.origin)
 NEXT_PUBLIC_APP_URL=http://localhost:3000
 NEXT_PUBLIC_REDIRECT_URL=http://localhost:3000/auth/callback
 
